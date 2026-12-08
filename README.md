@@ -12,23 +12,21 @@ Her alıştırma ayrı bir dosyadadır ve konusuna göre bir bölüm klasöründ
 
 ## 🗺️ Yol Haritası
 
-Alıştırmalar, Programlamaya Giriş dersinin 14 haftalık planına göre **bölümler** halinde klasörlenir. Her bölüm o haftalarda işlenen konuyu kapsar.
+Alıştırmalar, Programlamaya Giriş dersinin 11 haftalık planına göre **bölümler** halinde klasörlenir. Her bölüm o haftalarda işlenen konuyu kapsar.
 
 | Bölüm | Konu | Hafta | Durum |
 |:-----:|------|:-----:|:-----:|
 | 01 | [Temel Kavramlar](01-temel-kavramlar/) — Giriş, veri tipleri ve operatörler | 1–2 | ✅ |
 | 02 | [Karar Yapıları](02-karar-yapilari/) — if / else, switch | 3 | ✅ |
 | 03 | [Döngüler](03-donguler/) — for, while | 4 | ✅ |
-| 04 | Diziler | 5 | ⏳ |
-| 05 | String, Struct ve Enum | 6 | ⏳ |
+| 04 | [Diziler](04-diziler/) — Tek ve iki boyutlu diziler, arama, sıralama | 5 | ✅ |
+| 05 | [String, Struct ve Enum](05-string-struct-enum/) — Metin işlemleri, yapılar, sabit listeleri | 6 | ✅ |
 | 06 | Fonksiyonlar | 7 | ⏳ |
-| — | *Ara Sınav* | 8 | |
 | 07 | İşaretçiler ve Dinamik Bellek | 9 | ⏳ |
 | 08 | Dosya İşlemleri ve Hatalar | 10 | ⏳ |
 | 09 | Sınıflar ve Nesneler | 11 | ⏳ |
 | 10 | Şablonlar ve STL | 12 | ⏳ |
 | 11 | Modern C++ ve İyi Pratikler | 13 | ⏳ |
-| — | *Proje Sunumları* | 14 | |
 
 ---
 
@@ -187,6 +185,45 @@ Koltuk Haritasi:
 
 ---
 
+## 📂 Bölüm 04 — Diziler
+
+| #  | Alıştırma | Konular |
+|:--:|-----------|---------|
+| 01 | [Toplam, Ortalama, En Büyük ve En Küçük](04-diziler/01_toplam_ortalama_min_max.cpp) | Diziler, toplayıcı değişken |
+| 02 | [Tek ve Çift Sayı Adedi](04-diziler/02_tek_cift_sayisi.cpp) | `%`, sayaç |
+| 03 | [Diziyi Ters Çevirme](04-diziler/03_diziyi_ters_cevirme.cpp) | Takas (swap) |
+| 04 | [Ortalamadan Büyük Elemanlar](04-diziler/04_ortalamadan_buyukler.cpp) | Ortalama, döngü içinde `if` |
+| 05 | [Aranan Elemanı Sayma](04-diziler/05_eleman_sayma.cpp) | Doğrusal arama |
+| 06 | [Kabarcık Sıralaması](04-diziler/06_kabarcik_siralama.cpp) | Bubble sort, iç içe `for` |
+| 07 | [İkili Arama](04-diziler/07_ikili_arama.cpp) | Binary search, `while`, `break` |
+| 08 | [İki Diziyi Birleştirme](04-diziler/08_dizi_birlestirme.cpp) | İndis kaydırma |
+| 09 | [Köşegenler Toplamı](04-diziler/09_kosegen_toplami.cpp) | İki boyutlu dizi |
+| 10 | [Matrisin Transpozu](04-diziler/10_matris_transpozu.cpp) | Satır / sütun indisleri |
+| 11 | [Matris Çarpımı](04-diziler/11_matris_carpimi.cpp) | Üç iç içe `for` |
+| 12 | [En Büyük Eleman ve Konumu](04-diziler/12_matriste_en_buyuk.cpp) | İki boyutlu dizide arama |
+
+---
+
+## 📂 Bölüm 05 — String, Struct ve Enum
+
+| #  | Alıştırma | Konular |
+|:--:|-----------|---------|
+| 01 | [Sesli ve Sessiz Harf Sayısı](05-string-struct-enum/01_sesli_sessiz_sayisi.cpp) | `string`, `getline`, `isalpha` |
+| 02 | [Kelime Sayısı](05-string-struct-enum/02_kelime_sayisi.cpp) | `bool` bayrak |
+| 03 | [Metni Ters Çevirme](05-string-struct-enum/03_metni_ters_cevirme.cpp) | `length`, takas |
+| 04 | [Palindrom Kontrolü](05-string-struct-enum/04_palindrom.cpp) | `tolower`, `?:` |
+| 05 | [Alfabetik Sıralama](05-string-struct-enum/05_alfabetik_siralama.cpp) | `string` karşılaştırma |
+| 06 | [Metinde Harf Sayma](05-string-struct-enum/06_harf_sayma.cpp) | `char`, `tolower` |
+| 07 | [Ad Soyad Düzenleme](05-string-struct-enum/07_ad_soyad_duzenleme.cpp) | `toupper`, `tolower` |
+| 08 | [Boşlukları Silme](05-string-struct-enum/08_bosluk_silme.cpp) | `string` birleştirme |
+| 09 | [En Pahalı Kitap](05-string-struct-enum/09_en_pahali_kitap.cpp) | `struct` dizisi |
+| 10 | [İki Nokta Arası Mesafe](05-string-struct-enum/10_iki_nokta_mesafesi.cpp) | `struct`, `sqrt` |
+| 11 | [Dikdörtgenin Alanı](05-string-struct-enum/11_dikdortgen_alani.cpp) | İç içe `struct`, `abs` |
+| 12 | [Öğrencileri Sıralama](05-string-struct-enum/12_ogrenci_siralama.cpp) | `struct` dizisi, bubble sort |
+| 13 | [Numaradan Ay Adı](05-string-struct-enum/13_ay_adi_enum.cpp) | `enum`, `switch` |
+
+---
+
 ## 🧠 Şimdiye Kadar İşlenen Konular
 
 - Değişkenler ve veri tipleri: `int`, `double`, `char`, `string`, `bool`
@@ -203,6 +240,11 @@ Koltuk Haritasi:
 - `break` ve `continue`, menü döngüsü ve giriş doğrulama
 - Toplayıcı ve bayrak (`bool`) değişkenler, bitiş değeriyle döngü sonlandırma
 - `<cmath>` ve `sqrt`, `long long`
+- Tek ve iki boyutlu diziler, matris işlemleri
+- Doğrusal arama, ikili arama ve kabarcık sıralaması
+- `string` işlemleri: `getline`, `length`, karşılaştırma ve birleştirme
+- `<cctype>` ile `isalpha`, `tolower`, `toupper`
+- `struct`, iç içe `struct`, `struct` dizileri ve `enum`
 
 ---
 
